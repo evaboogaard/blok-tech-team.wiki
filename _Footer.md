@@ -1,1 +1,1 @@
-Team 5 | Block-Tech
+Team 5 | Blok-Tech
