@@ -10,6 +10,7 @@
 ## Configuration 
 
 * Version controle 
+* Coding standards 
 
 
 ## Features 
