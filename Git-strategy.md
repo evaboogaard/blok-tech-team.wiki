@@ -19,13 +19,28 @@ Version control is a system that keeps track of changes in files over a period o
 
 More info about this rules: [How to Write a Git Commit Message](https://cbea.ms/git-commit/)
 
-### Specify the type of commit
-* feat: The new feature you're adding to a particular application
-* fix: A bug fix
-* style: Feature and updates related to styling
-* refactor: Refactoring a specific section of the codebase
-* test: Everything related to testing
-* docs: Everything related to documentation
-* chore: Regular code maintenance.
 
-You can also use emojis to represent commit types https://gitmoji.dev/ 
+### Gitmoji
+We are going to use [gitmoji](https://gitmoji.dev/) when writing our commit messages. At a glance you can see what the change is that has been made, and the subject line behind it serves as support. Here are the main emojis we use and what they mean:
+
+:fire: ```:fire:``` Remove code or files.
+
+:bug: ```:bug:``` Fix a bug.
+
+:sparkles: ```:sparkles:``` Introduce new features.
+
+:memo: ```:memo:``` Add or update documentation.
+
+:lipstick: ```:lipstick:``` Add or update the UI and style files.
+
+:tada: ```:tada:``` Begin a project.
+
+:white_check_mark: ```:white_check_mark:``` Add, update, or pass tests.
+
+:rotating_light: ```:rotating_light:``` Fix compiler / linter warnings.
+
+:construction: ```:construction:``` Work in progress.
+
+:see_no_evil: ```:see_no_evil:``` Add or update a .gitignore file.
+
+:package: ```:package:``` Add or update compiled files or packages.
