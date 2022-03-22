@@ -1,5 +1,8 @@
 # Wireframes
 
+Color Palette: #ffffff, #dfe9f2, #97a8bb, #637c98, #304d6e
+
+<img width="1440" alt="Schermafbeelding 2022-03-22 om 16 18 08" src="https://user-images.githubusercontent.com/94062754/159516099-d5269750-a91f-40f1-b6d5-5b5671980518.png">
 
 <img width="250px" src="https://user-images.githubusercontent.com/94062754/159496762-700c3401-f57a-44d3-b664-404c48b42e0e.png">
 <img width="250px" src="https://user-images.githubusercontent.com/94062754/159496900-e057d30d-39ca-4689-b1d8-6de57f898b6a.png">
