@@ -9,5 +9,4 @@
 * The user must be able to save their results to their favourites list.  
 * The user must be able to find back their favourites. 
 * The user must be able to delete a restaurant out of their favourites list. 
-* De gebruiker moet informatie van het restaurant op de kaart kunnen zien. 
 * The user must be able to find the information from the restaurant on the card. 
