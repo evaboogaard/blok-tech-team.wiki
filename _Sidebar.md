@@ -9,8 +9,10 @@
 
 ## Configuration 
 
-* Version controle 
-* Coding standards 
+* [Version Control](https://github.com/evaboogaard/blok-tech-team/wiki/Version-Control)
+* [Coding Standards](https://github.com/evaboogaard/blok-tech-team/wiki/Coding-Standards)
+* [MVC](https://github.com/evaboogaard/blok-tech-team/wiki/MVC)
+
 
 
 ## Features 
