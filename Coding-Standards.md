@@ -54,7 +54,7 @@ We like to create variables for as much CSS as possible. This includes all of th
 ```
 
 ### Thematic Order
-I like to order my styles a certain way. I don't keep very strict rules for myself, but I always try to do it like this:
+We like to order our styles a certain way. We don't keep very strict rules, but we try to do it like this:
 1. Display
 2. Positioning
 3. Sizing of the element
