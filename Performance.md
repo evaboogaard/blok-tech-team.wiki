@@ -1,1 +1,6 @@
 # Performance
+
+## Lazy Loading
+
+
+## Compression
