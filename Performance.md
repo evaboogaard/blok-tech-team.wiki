@@ -2,9 +2,10 @@
 
 ## Lazy Loading
 
-Lazy loading is a technique that can be used to improve the loading speed of your website. 
+Lazy loading is een techniek wat gebruikt wordt om je website sneller in te laten laden. Zonder het gebruik van lazy loading worden alle componenten van de website gelijk ingeladen wat veel tijd kan innemen, vooral als het een grote website is. Met het gebruik van lazy loading worden alle componenten die deze attribute hebben, pas ingeladen op het moment dat de gebruiker bijna bij de component is. Dit zal dus ervoor zorgen dat de site sneller laad omdat de website niet alles hoeft te laden. 
 
-## Compression
+## Less HTTP requests and Compression
+
 
 ## Asynchronous loading 
 
