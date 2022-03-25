@@ -1,5 +1,5 @@
 # Model View Controller
-![image](https://user-images.githubusercontent.com/94062754/160141556-9123abdc-4b7a-4cff-82d9-f22e17bb3ffe.png)
+<img width="637" alt="Schermafbeelding 2022-03-25 om 15 35 39" src="https://user-images.githubusercontent.com/94062754/160141628-e6332b65-e110-489f-af94-cae8b07f82a1.png">
 
 
 ## Sources
