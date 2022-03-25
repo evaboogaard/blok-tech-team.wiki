@@ -2,12 +2,12 @@
 
 A great programmer writes code in a certain 'style' that is clear and well-defined. This 'style' is kind of like a set of guidelines that optimizes your code. These are coding standards.
 
-Every company has its own standards and preferences, but it's important that the programmers all use the same coding standards. This way it's way easier to work together, ask someone for help, and it just looks more professional in general.
+Every company has its own standards and preferences, but it's important that all of the programmers use the same coding standards. This way it's way easier to work together, ask someone for help, and it just looks more professional in general.
 
 The benefits of coding standards include (but are not limited to):
-- Your ode is easier to read and maintain
+- Your code is easier to read and maintain
 - Collaboration is way easier
-- Saves a lot of time (and time = money)
+- Saves up a lot of time (and time = money)
 - Makes the code less complicated
 
 ## My coding standards
@@ -97,4 +97,4 @@ button {
 We use Beautify as a formatter.
 
 ### Clear Names
-Last but not least, it's important to name your variables, functions, classes, id's etc. clearly. This way, when you come back from Christmas break, you aren't faces with code that looks like a language you've never seen before.
+Last but not least, it's important to name your variables, functions, classes, id's etc. clearly. This way, when you come back from Christmas break, you aren't confronted with code that looks like a language you've never seen before.
