@@ -13,6 +13,9 @@
 * [MVC](https://github.com/evaboogaard/blok-tech-team/wiki/MVC)
 * [Sessions](https://github.com/evaboogaard/blok-tech-team/wiki/Sessions)
 
+## Client-Side
+
+* [Performance](https://github.com/evaboogaard/blok-tech-team/wiki/Performance)
 
 
 
