@@ -17,7 +17,7 @@ Version control is a system that keeps track of changes in files over a period o
 1. Wrap the body at 72 characters
 1. Use the body to explain what and why vs. how
 
-More info about this rules: [How to Write a Git Commit Message](https://cbea.ms/git-commit/)
+More info about these rules: [How to Write a Git Commit Message](https://cbea.ms/git-commit/)
 
 
 ### Gitmoji
