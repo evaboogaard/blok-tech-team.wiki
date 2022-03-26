@@ -19,12 +19,11 @@
 * [Performance](https://github.com/evaboogaard/blok-tech-team/wiki/Performance)
 
 
-
 ## Features 
 
 * [Register and login](https://github.com/evaboogaard/blok-tech-team/wiki/Register-and-login)
-* Swiping 
-* Filters 
+* [Swiping ](https://github.com/evaboogaard/blok-tech-team/wiki/Swiping)
+* [Filter](https://github.com/evaboogaard/blok-tech-team/wiki/Filters)
 
 ## Topics 
 
