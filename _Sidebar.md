@@ -22,6 +22,6 @@
 
 ## Features 
 
-* Register and login 
+* [Register and login](https://github.com/evaboogaard/blok-tech-team/wiki/Register-and-login)
 * Swiping 
 * Filters 
