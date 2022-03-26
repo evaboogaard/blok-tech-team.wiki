@@ -9,7 +9,30 @@ De bundlers die ik zal onderzoeken zijn:
 -	ESbuild 
 
 
-Parcel 
+__Parcel__
 
+Parcel is een bundler die vooral bekend staat voor zijn snelheid en effectiviteit. Het neemt je mee door het hele proces van het starten van een project tot het online gooien van je applicatie. 
+
+De tools die parcel aanbiedt zijn:
+
+-	Image optimization: parcel ondersteund en helpt je met het optimalizeren van de images op je website. Denk onder andere aan resizing en converting van de afbeeldingen. 
+-	Minification: Parcel zal je hele code, JavaScript, CSS en HTML maximaal optimaliseren om zo je website sneller te laten laden. 
+-	Parcel supports lazy loading by splitting the bundle into small pieces 
+-	Claims to be 10x-20x faster than other JavaScript-based tools 
+
+
+__Webpack__
+
+
+__Browserify__
+
+
+__ESbuild__
+
+__Bronnen:__
+
+-	https://parceljs.org
+-	https://dev.to/underscorecode/javascript-bundlers-an-in-depth-comparative-is-webpack-still-the-best-bundler-in-2021-59jk
+-	https://enlear.academy/top-5-javascript-module-bundlers-for-2021-e6fe17657fb
 
 Dit stuk is geschreven door Anneke 
