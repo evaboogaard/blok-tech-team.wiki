@@ -2,17 +2,17 @@
 
 ## Lazy Loading
 
-Lazy loading is een techniek wat gebruikt wordt om je website sneller in te laten laden. Zonder het gebruik van lazy loading worden alle componenten van de website gelijk ingeladen wat veel tijd kan innemen, vooral als het een grote website is. Met het gebruik van lazy loading worden alle componenten die deze attribute hebben, pas ingeladen op het moment dat de gebruiker bijna bij de component is. Dit zal dus ervoor zorgen dat de site sneller laad omdat de website niet alles hoeft te laden. 
+Lazy loading is a technique that is used to make your website load faster. Without the use of lazy loading, all components of the website are loaded immediately which can take a lot of time, especially if it is a large website. With the use of lazy loading, all components that have this attribute are only loaded when the user is almost at the component. This will result in a faster interaction with the user and application. 
 
 ## Less HTTP requests and Compression
 
-In een onderzoek van Yahoo is er uitgekomen dat 80% van de tijd dat de website nodig heeft komt door de http requests. Daarom is het belangrijk om als developer goed naar je code te kijken om te kijken of alle code echt nodig zijn om je website te kunnen runnen. Als je het aantal van http request kan verminderen zal dit het laden van de website veel verbeteren. 
+In a study by Yahoo, it has been found that 80% of the time that the website needs to load is due to the http requests. That is why it is important as a developer to take a good look at your code to see if all the code is really needed to run your website. If you can reduce the number of http requests it will improve the loading of the website a lot.
 
-Verder zou het ook helpen als je verschillende files samenvoegt. Met een grote website heb je veel verschillende files die natuurlijk ook ervoor zorgen dat het inladen van de website wat langer duurt. Dit kan verbeterd worden als je files samenvoegt door middel van bundlers. Bundlers voegen files samen en zorgt voor minder wit ruimte. Dit maakt het natuurlijk niet makkelijker om te lezen maar dit zorgt er wel voor dat de browser minder regels hoeft in te laden. 
+It would also help if you merge different files. With a large website you have many different files that of course also ensure that the website takes a little longer to load. This can be improved if you merge files using bundlers. Bundlers merge files and reduces white space. This of course does not make it easier to read, but it does ensure that the browser has to load fewer lines.
 
 ## Asynchronous loading 
 
-De Css en JavaScript zijn vaak grote files die veel regels bevatten om de website te runnen. Maar niet alle regels worden altijd gelijk gebruikt. Dit komt natuurlijk omdat de gebruiker niet gelijk de hele site in een oogopslag te zien krijgt. Dit kan verbeterd worden door het gebruik van asynchroon laden. Als de code synchronisch is getypt dan zal de browser van boven naar beneden gelezen worden. Dit zorgt ervoor dat de files niet verder worden gelezen als een stukje code wat tijd nodig heeft om volledig te laden. Om je code asynchroon te typen zorgt het ervoor dat de code verder wordt gelezen op het moment dat een stukje code langer tijd nodig heeft om te laden. 
+CSS and JavaScript are often large files that contain many rules to run the website. But not all lines of code are always used immediately. This is of course because the user does not immediately see the entire site at a glance. This can be improved by using asynchronous loading. If the code is typed synchronously the browser will be read the code from top to bottom. This ensures that the files are not read any further if a piece of code takes some time to fully load. Typing your code asynchronously ensures that the code is read further when a piece of code takes longer to load.
 
 
 ## Sources
