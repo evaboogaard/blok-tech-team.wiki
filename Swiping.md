@@ -1,0 +1,1 @@
+Stukje over swiping 
