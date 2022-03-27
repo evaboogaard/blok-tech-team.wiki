@@ -1,7 +1,6 @@
 # Error Handling
-## Wat is error handling?
-
-## Waarom zou je error handling moeten toepassen?
+## Wat is error handling en waarom zou je het moeten toepassen?
+Bugfixing is vrij lastig en het kan soms erg lang duren voor je de error gevonden en opgelost hebt, error handling kan je hierbij helpen. Error handling helpt je namelijk met het op sporen van de errors en helpt je om de gevonden errors vervolgens zo snel mogelijk op te lossen. Dit is dus niet iets wat je per se moet gebruiken, maar het scheelt je een hoop tijd en hoofdpijn als je wel error handling toepast in je code.
 
 ## Soorten errors
 
@@ -31,3 +30,4 @@
 Door Pip 
 
 https://sematext.com/blog/node-js-error-handling/
+https://www.geeksforgeeks.org/how-to-handle-errors-in-node-js/#:~:text=Error%20handling%20is%20a%20mandatory%20step%20in%20application,because%20their%20behavior%20may%20vary%2C%20unlike%20synchronous%20functions.
