@@ -2,11 +2,6 @@
 ## Wat is error handling en waarom zou je het moeten toepassen?
 Bugfixing is vrij lastig en het kan soms erg lang duren voor je de error gevonden en opgelost hebt, error handling kan je hierbij helpen. Error handling helpt je namelijk met het op sporen van de errors en helpt je om de gevonden errors vervolgens zo snel mogelijk op te lossen. Dit is dus niet iets wat je per se moet gebruiken, maar het scheelt je een hoop tijd en hoofdpijn als je wel error handling toepast in je code.
 
-## Soorten errors
-
-### Operational Errors
-
-### Programmer Errors
 
 ## Hoe pas je error handling toe?
 
