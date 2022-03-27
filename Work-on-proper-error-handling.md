@@ -1,5 +1,4 @@
 # Error Handling
-
 ## Wat is error handling?
 
 ## Waarom zou je error handling moeten toepassen?
