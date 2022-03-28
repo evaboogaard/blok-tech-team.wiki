@@ -1,6 +1,6 @@
-# Welcome to the wiki of our matching app: 'Dinder'
+# 'Dinder'
 
-This matching application is created by:
+Welcome to the wiki of our matching app, this matching application is created by:
 
 * Daniël Vink
 * Pip Harsveld
