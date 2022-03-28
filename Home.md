@@ -1,4 +1,4 @@
-# 'Dinder'
+# Dinder
 
 Welcome to the wiki of our matching app, this matching application is created by:
 
