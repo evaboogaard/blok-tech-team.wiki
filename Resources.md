@@ -1,1 +1,11 @@
-# resources
+## Images restaurants
+* [The Breakfast Club](https://thebreakfastclub.nl/locatie/zuidas/)
+* [Café Fest](https://www.hva.nl/locaties/andere-niet-hva-locaties/cafe-fest.html)
+* [Jansz](https://www.culy.nl/restaurants/jansz-in-het-pulitzer-hotel/)
+* [Wilde Zwijnen](https://www.dehippevegetarier.nl/vegetarische-hotspots/wilde-zwijnen-verstopte-parel/)
+* [Blauw](https://restaurantblauw.nl/)
+* [Stork](https://www.tripadvisor.nl/LocationPhotoDirectLink-g188590-d2060541-i103872041-Cafe_Restaurant_Stork-Amsterdam_North_Holland_Province.html)
+* [Moeders](https://moeders.com/nl/menukaart)
+* [De Kas](https://restaurantdekas.com/nl/reserveren)
+* [Sotto Pizza](https://www.thefork.nl/restaurant/sotto-pizza-kadijksplein-r330017)
+* [Eddy Spaghetti](https://www.amsterdammagazine.com/nl/restaurants/italiaans/eddy-spaghetti/)
