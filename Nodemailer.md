@@ -85,7 +85,7 @@ let transporter = nodemailer.createTransport({
               });
 ```
 
-This way, the user will get an e-mail that welcomes them to our application once they create their account. Cool stuff. Thanks for reading.
+This way, the user will get an e-mail that welcomes them to our application once they create their account. Sick. Thanks for reading.
 
 
 ## Sources
