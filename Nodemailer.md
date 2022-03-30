@@ -64,6 +64,29 @@ main().catch(console.error);
 
 The comments they put above every piece of code are a big help for an idiot like me. So thanks, nodemailer, we appreciate it.
 
+Of course, copy-pasting the code isn't how we do things here, we had to create a way to send the e-mail when the user creates their account. This means we're going to implement this nodemailer code into the /createaccount post request.
+
+Weirdly enough, this meant a lot of code could be deleted. In our 'else' statement within the user.save, we put the following code:
+
+```javascript
+let transporter = nodemailer.createTransport({
+                service: "hotmail",
+                auth: {
+                  user: "dinder.co@hotmail.com",
+                  pass: "dinder420",
+                },
+              });
+            
+              transporter.sendMail({
+                from: '"Dinder" <dinder.co@hotmail.com>', // sender
+                to: user.email, // receiver
+                subject: "Welcome to Dinder🍽!", // subject
+                text: "Hi " + user.fname + " " + user.lname + ", welcome to Dinder!", // body
+              });
+```
+
+This way, the user will get an e-mail that welcomes them to our application once they create their account. Cool stuff. Thanks for reading.
+
 
 ## Sources
 - https://nodemailer.com/about/
