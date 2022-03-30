@@ -3,8 +3,10 @@
 Bugfixing is vrij lastig en het kan soms erg lang duren voor je de error gevonden en opgelost hebt, error handling kan je hierbij helpen. Error handling helpt je namelijk met het op sporen van de errors en helpt je om de gevonden errors vervolgens zo snel mogelijk op te lossen. Dit is dus niet iets wat je per se moet gebruiken, maar het scheelt je een hoop tijd en hoofdpijn als je wel error handling toepast in je code.
 
 ## Soorten errors
-Alle errors zijn onder te verdelen in twee categorieën: operational errors en programmer errors. Bij een operationele error worden er fouten verwacht in de Node.js-runtime die afgehandelt moeten worden, dit betekent dus niet dat de applicatie zelf bugs bevat.
-Het is belangrijk om het verschil tussen deze twee te weten, 
+Alle errors zijn onder te verdelen in twee categorieën: operational errors en programmer errors. Bij een operationele error worden er fouten verwacht in de Node.js-runtime die afgehandeld moeten worden, dit betekent dus niet dat de applicatie zelf bugs bevat. Denk bij een operationele error aan een ongeldige gebruikers invoer of een fout bij het connecten met de server. 
+Programmer errors komen voort uit een slecht geschreven code, de fout ligt hier dus bij de programmeur. Denk hierbij aan een asynchrone functie zonder callback of onjuiste parameters die worden doorgegeven aan een functie.
+
+Het is belangrijk om het verschil tussen deze twee soorten errors te weten, omdat je dan niet onnodig je applicatie plat hoeft te leggen. Stel er treedt een operational error op omdat de gebruiker een ongeldige input heeft gegeven, is het heel onhandig om de hele applicatie opnieuw op te starten. Daartegenover staat dat wanneer er een programmer error optreedt, het geen nut heeft om de app met bug draaiende te houden. Je kan in dat geval beter de applicatie even offline te halen om de bug op te lossen.
 
 ## Hoe pas je error handling toe?
 
