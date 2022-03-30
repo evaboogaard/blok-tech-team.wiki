@@ -28,7 +28,7 @@
 ## Topics 
 
 * [Implement Continuous Integration (deployment) ](https://github.com/evaboogaard/blok-tech-team/wiki/Implement-Continuous-Integration-(deployment))
-* [Send registration e-mail with Node-mailer](https://github.com/evaboogaard/blok-tech-team/wiki/Send-registration-e-mail-with-Node-mailer)
+* [Nodemailer](https://github.com/evaboogaard/blok-tech-team/wiki/Nodemailer)
 * [Work on proper error handling ](https://github.com/evaboogaard/blok-tech-team/wiki/Work-on-proper-error-handling)
 * [Use Mongoose to object model your database](https://github.com/evaboogaard/blok-tech-team/wiki/Use-Mongoose-to-object-model-your-database)
 * [Bundlers](https://github.com/evaboogaard/blok-tech-team/wiki/Bundlers)
