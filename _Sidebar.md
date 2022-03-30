@@ -32,3 +32,6 @@
 * [Work on proper error handling ](https://github.com/evaboogaard/blok-tech-team/wiki/Work-on-proper-error-handling)
 * [Use Mongoose to object model your database](https://github.com/evaboogaard/blok-tech-team/wiki/Use-Mongoose-to-object-model-your-database)
 * [Bundlers](https://github.com/evaboogaard/blok-tech-team/wiki/Bundlers)
+
+## Meta
+* [Resources](https://github.com/evaboogaard/blok-tech-team/wiki/Resources)
