@@ -7,7 +7,24 @@ npm install mongoose
 ```
 
 ## Schema's
+Everything in Mongoose starts with a Schema. Each schema maps to a MongoDB collection and defines the shape of the documents within that collection.
+For our project we are also using mongoose schema's, for the restaurants and users.
+```
+const mongoose = require("mongoose");
 
+const restaurantSchema = new mongoose.Schema({
+	name: String,
+	img: String,
+	address: String,
+	price: String,
+	time: String,
+	preference: String,
+	stars: String,
+	distance: String
+});
+
+module.exports = mongoose.model("restaurant", restaurantSchema);
+```
 
 ## Validation
 
