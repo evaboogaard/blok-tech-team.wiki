@@ -11,6 +11,7 @@ Het is belangrijk om het verschil tussen deze twee soorten errors te weten, omda
 ## Hoe pas je error handling toe?
 
 ### Aanmaken van exceptions
+Errors worden in Node.js afgehandeld door middel van exceptions
 ```
 throw value
 ```
@@ -54,3 +55,7 @@ Door Pip
 https://sematext.com/blog/node-js-error-handling/
 
 https://www.geeksforgeeks.org/how-to-handle-errors-in-node-js/#:~:text=Error%20handling%20is%20a%20mandatory%20step%20in%20application,because%20their%20behavior%20may%20vary%2C%20unlike%20synchronous%20functions.
+
+https://stackify.com/node-js-error-handling/
+
+https://nodejs.dev/learn/error-handling-in-nodejs
