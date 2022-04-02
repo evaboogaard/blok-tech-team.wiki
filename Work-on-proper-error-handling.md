@@ -10,17 +10,23 @@ Het is belangrijk om het verschil tussen deze twee soorten errors te weten, omda
 
 ## Hoe pas je error handling toe?
 
-1. Use Custom Errors to Handle Operational Errors
+### Aanmaken van exceptions
+```
+throw value
+```
 
-2. Use a Middleware
+### Error objects
+```
+throw new Error ('Something went wrong')
+```
 
-3. Restart Your App Gracefully to Handle Programmer Errors
+### Try/catch statement
+```
+try {
+  // some code
+} catch (e) {}
+```
 
-4. Catch All Uncaught Exceptions
-
-5. Catch All Unhandled Promise Rejections
-
-6. Use a Centralized Location for Logs and Error Alerting
 
 
 ## Toepassing van error handling in Dinder
