@@ -27,6 +27,22 @@ try {
 } catch (e) {}
 ```
 
+### Promises
+```
+doSomething1()
+  .then(doSomething2)
+  .then(doSomething3)
+  .catch(err => console.error(err))
+```
+
+### Async/await
+```
+async function someFunction(){
+  try{
+    await someOtherFunction()
+  } catch (err) {
+  
+```
 
 
 ## Toepassing van error handling in Dinder
