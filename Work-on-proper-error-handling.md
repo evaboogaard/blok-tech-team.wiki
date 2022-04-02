@@ -10,16 +10,13 @@ Het is belangrijk om het verschil tussen deze twee soorten errors te weten, omda
 
 ## Hoe pas je error handling toe?
 
-### Aanmaken van exceptions
-Errors worden in Node.js afgehandeld door middel van exceptions
-```
-throw value
-```
-
 ### Error objects
+Het eerste dat je moet weten over error handling zijn error objects. Hier zie je een voorbeeld van hoe zo een error object eruit kan zien:
 ```
 throw new Error ('Something went wrong')
 ```
+Bij een error object gebeuren er twee dingen
+
 
 ### Try/catch statement
 ```
