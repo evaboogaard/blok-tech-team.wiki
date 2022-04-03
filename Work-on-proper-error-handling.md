@@ -15,7 +15,8 @@ Het eerste dat je moet weten over error handling zijn error objects. Hier zie je
 ```
 throw new Error ('Something went wrong')
 ```
-Bij een error object gebeuren er twee dingen
+Bij een error object gebeuren er twee dingen; er wordt een error object aangemaakt en wordt vervolgens aangeroepen (throw). Het aanmaken van dit object wordt gedaan met ```new Error ('Something went wrong')```. ```new``` is het keyword voor een nieuw errorobject, ```Error``` is de naam die je het error object meegeeft (hier kun je dus zelf een geschikte naam voor bedenken) en ```('Something went wrong')``` is de message die in de console log verschijnt als de error optreedt.
+Nu het error object is aangemaakt
 
 
 ### Try/catch statement
