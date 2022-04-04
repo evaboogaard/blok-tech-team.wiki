@@ -34,3 +34,9 @@ const userSchema = new mongoose.Schema({
 ```
 
 This is the schema that's connected to our MongoDB database.
+
+When the user creates their account, this is what's saved in the database. We used hashing for the passwords so the data is stored safely.
+
+<img width="887" alt="Schermafbeelding 2022-04-04 om 15 59 42" src="https://user-images.githubusercontent.com/94062754/161560330-b67b125a-951c-489a-902d-b47527e2b907.png">
+
+By finding the user by their e-mail address, we can manipulate this user data - which means we can delete or update a user. Using sessions we can log a user in or out.
