@@ -1,4 +1,6 @@
 # Dinder
+![dinder-01](https://user-images.githubusercontent.com/94062754/161558386-cfbd8e90-e848-47b1-a17e-2d58f3c3384c.png)
+
 
 Welcome to the wiki of our matching app, this matching application is created by:
 
