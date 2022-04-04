@@ -2,7 +2,7 @@
 
 ## Pre- & Post-Processing
 ### SASS
-We used SASS as a post-processor. We divided our SCSS files into different components so it's easier to understand. All of the different SCSS components are sent into our main.css file, which means the browser doesn't have to load all of the different files. This results into better performance.
+We used SASS as a post-processor. The fun part of using SCSS is the nesting of different elements. It's a lot more clear when working in a team which elements are called upon by certain selectors. We divided our SCSS files into different components so it's easier to understand. All of the different SCSS components are sent into our main.css file, which means the browser doesn't have to load all of the different files. This results into better performance.
 
 Our file structure looks like this:
 
@@ -76,7 +76,6 @@ $err-color: rgb(179, 0, 0);
   --err-color: #{$err-color};
 }
 ```
-
 
 
 
