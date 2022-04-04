@@ -17,6 +17,8 @@
 ## Client-Side
 
 * [Performance](https://github.com/evaboogaard/blok-tech-team/wiki/Performance)
+* [Component](https://github.com/evaboogaard/blok-tech-team/wiki/Component)
+
 
 
 ## Features 
