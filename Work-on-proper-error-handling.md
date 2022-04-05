@@ -1,22 +1,25 @@
 # Error Handling
-## Wat is error handling en waarom zou je het moeten toepassen?
-Bugfixing is vrij lastig en het kan soms erg lang duren voor je de error gevonden en opgelost hebt, error handling kan je hierbij helpen. Error handling helpt je namelijk met het op sporen van de errors en helpt je om de gevonden errors vervolgens zo snel mogelijk op te lossen. Dit is dus niet iets wat je per se moet gebruiken, maar het scheelt je een hoop tijd en hoofdpijn als je wel error handling toepast in je code.
+## What is error handling and why should you use it?
+Bug fixing is quite difficult and sometimes it can take a long time to find and fix the error, but error handling can help you with that. Error handling helps you to find the errors and helps you to solve the found errors as soon as possible. This is not something you should necessarily use, but it saves you a lot of time and frustration if you do use error handling in your code.
 
-## Soorten errors
-Alle errors zijn onder te verdelen in twee categorieën: operational errors en programmer errors. Bij een operationele error worden er fouten verwacht in de Node.js-runtime die afgehandeld moeten worden, dit betekent dus niet dat de applicatie zelf bugs bevat. Denk bij een operationele error aan een ongeldige gebruikers invoer of een fout bij het connecten met de server. 
-Programmer errors komen voort uit een slecht geschreven code, de fout ligt hier dus bij de programmeur. Denk hierbij aan een asynchrone functie zonder callback of onjuiste parameters die worden doorgegeven aan een functie.
+## Types of errors
+All errors can be divided into two categories: operational errors and programmer errors. With an operational error, errors are expected in the Node.js runtime. This does not mean that the application itself contains bugs. Think of an operational error such as an invalid user input or an error when connecting to the server. 
+Programmer errors arise from poorly written code, so the fault lies with the programmer. Examples are an asynchronous function without a callback or incorrect parameters passed to a function.
 
-Het is belangrijk om het verschil tussen deze twee soorten errors te weten, omdat je dan niet onnodig je applicatie plat hoeft te leggen. Stel er treedt een operational error op omdat de gebruiker een ongeldige input heeft gegeven, is het heel onhandig om de hele applicatie opnieuw op te starten. Daartegenover staat dat wanneer er een programmer error optreedt, het geen nut heeft om de app met bug draaiende te houden. Je kan in dat geval beter de applicatie even offline te halen om de bug op te lossen.
+It is important to know the difference between these two types of errors, because then you don't have to bring your application down unnecessarily. Suppose an operational error occurs because the user has given an invalid input, it is very inconvenient to restart the whole application. On the other hand, if a programmer error occurs, there is no point in keeping the app running with a bug. In that case it is better to take the application offline for a while to fix the bug.
 
-## Hoe pas je error handling toe?
+
+## How do you apply error handling?
 
 ### Error objects
-Het eerste dat je moet weten over error handling zijn error objects. Hier zie je een voorbeeld van hoe zo een error object eruit kan zien:
+The first thing you need to know about error handling are error objects. Here is an example of what such an error object might look like:
 ```
 throw new Error ('Something went wrong')
 ```
-Bij een error object gebeuren er twee dingen; er wordt een error object aangemaakt en wordt vervolgens aangeroepen (throw). Het aanmaken van dit object wordt gedaan met ```new Error ('Something went wrong')```. ```new``` is het keyword voor een nieuw errorobject, ```Error``` is de naam die je het error object meegeeft (hier kun je dus zelf een geschikte naam voor bedenken) en ```('Something went wrong')``` is de message die in de console log verschijnt als de error optreedt.
-Nu het error object is aangemaakt, kunnen we het door middel van ```throw``` versturen. Het throw keyword zorgt ervoor dat het programma wordt stopgezet en de errormessage verstuurd wordt naar de console log.
+With an error object, two things happen; an error object is created and then called (throw). Creating this object is done with ```new Error ('Something went wrong')```. ```new``` is the keyword for a new error object, ```Error``` is the name you give the error object (you can think of a suitable name for this yourself) and ```('Something went wrong')``` is the message that appears in the console log when the error occurs.
+Now that the error object has been created, we can send it by using ```throw```. The throw keyword causes the program to stop and the errormessage to be sent to the console log.
+
+
 
 
 ### Try/catch statement
