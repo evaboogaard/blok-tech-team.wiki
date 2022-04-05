@@ -79,7 +79,8 @@ After this research, a considerable amount of knowledge was gained regarding the
 -	https://dev.to/underscorecode/javascript-bundlers-an-in-depth-comparative-is-webpack-still-the-best-bundler-in-2021-59jk
 -	https://enlear.academy/top-5-javascript-module-bundlers-for-2021-e6fe17657fb
 -	https://esbuild.github.io
-
+- https://css-tricks.com/gulp-for-beginners/
+- https://developers.google.com/web/ilt/pwa/introduction-to-gulp
 
 ## Author 
 
