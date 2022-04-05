@@ -2,13 +2,15 @@ Under the heading 'Perfomance', we already discussed about how the website can b
 
 The bundlers explored are:
 
- Parcel
+Parcel
  
 Webpack
  
 Browserify
  
 ESbuild
+
+Gulp
 
 __Parcel__
 
@@ -54,9 +56,22 @@ The tools that ESbuild currently offers are:
 - An offer for different plugins that can be downloaded
 - Is fast and effective without using a cache
 
+__Gulp__
+
+Gulp is a developer friendly task runner that can be used for multiple tasks while coding. It isn't considered as a populair or well-known bundler but it has his good sides and is easy to use. 
+
+The tools that Gulp offers are: 
+
+- Automatically reloading the browser whenever a file is saved
+- The task runner is  easy to configure 
+- Won't likely crash due to its work method 
+- Optimises CSS, JavaScript, and images 
+- Compiles Sass to CSS
+
+
 __My choice__
 
-After this research, a considerable amount of knowledge was gained regarding the different blundlers currently on the market.  ESbuild is what I'm pretty new to researching so it doesn't currently have many features that could be relevant to our project.  Browserify could be a good option but needs plugins to make it work.  This again takes time to install and examine everything.  Webpack could also be a very good option.  It is easy to use and gives the opportunity to grow further through the use of plugins.  But I personally choose Parcel because the features fit our project well.  It will optimize and load all the images we have on our website without affecting the speed of the website.  Furthermore, it is known as the fastest bundler on the market.
+After this research, a considerable amount of knowledge was gained regarding the different blundlers currently on the market.  ESbuild is what I'm pretty new to researching so it doesn't currently have many features that could be relevant to our project.  Browserify could be a good option but needs plugins to make it work.  This again takes time to install and examine everything. Webpack could also be a very good option. It is easy to use and gives the opportunity to grow further through the use of plugins. Gulp would have been a good option too to imply for our application. It withholds tools that would be a perfect fit for our application. But I personally choose Parcel because the features fit our project well.  It will optimize and load all the images we have on our website without affecting the speed of the website.  Furthermore, it is known as the fastest bundler on the market.
 
 ## Sources:
 
