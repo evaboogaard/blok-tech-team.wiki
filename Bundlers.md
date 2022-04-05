@@ -1,77 +1,66 @@
-In het kopje ‘Perfomance’ hebben we het al een beetje overgehad hoe je je website sneller in zou kunnen laden. Dit zorgt natuurlijk voor een snellere en betere user experience. Een manier om dit te doen is om alle css files of/ en javascript files samen te voegen in een gezamelijke file. Dit zal ervoor zorgen dat de browser minder regels moet aflezen wat zal resulteren in een sneller ladende site. Dit proces kan gemakkelijk gedaan worden door bundlers. Een bundler is een tool waardoor je deze files samen kan voegen tot een bestand, zodat je dit niet handmatig hoeft te doen. Dit is natuurlijk ideaal voor een developer om te gebruiken. Naast dat het je tijd bespaard, zal dit ook helpen dat er geen fouten komen te staan in het samengevoegde document. In dit onderzoek zal ik paar bundlers gaan onderzoeken en kijken wat de voordelen van deze bundlers zijn. Aan het einde van het onderzoek zal ik er een kiezen. Deze zal ik voorstellen aan het team en we zullen dan gezamenlijk beslissen of we deze bundler willen gaan gebruiken voor ons eigen project. 
+Under the heading 'Perfomance', we already discussed about how the website can be loaded quicker.  This of course ensures a faster and better user experience.  One way in doing so is to merge all css files or/ and javascript files into one common file.  This will ensure that the browser has to read fewer lines resulting in a faster loading site.  This process can be easily done by bundlers.  A bundler is a tool that allows you to merge these files automatically.  This is of course ideal for a developer to use.  In addition to saving time, this will also ensure that there are no errors in the merged document.  This research will investigate a few bundlers and analyse their advantages following which, one of them will be selected at the end of the survey.  This will be then introduced to the team and a decision will then be made on its implementation for our own project.
 
-De bundlers die ik zal onderzoeken zijn:
+The bundlers explored are:
 
-
--	Parcel 
--	Webpack 
--	Browserify 
--	ESbuild 
-
+ Parcel
+ 
+Webpack
+ 
+Browserify
+ 
+ESbuild
 
 __Parcel__
 
-Parcel is een bundler die vooral bekend staat voor zijn snelheid en effectiviteit. Het neemt je mee door het hele proces van het starten van een project tot het online gooien van je applicatie. 
+Parcel is a bundler best known for its speed and effectiveness.  It takes you through the entire process from starting a project to throwing your application online.
 
-De tools die parcel aanbiedt zijn:
+The tools that parcel offers are:
 
--	Image optimization: parcel ondersteund en helpt je met het optimalizeren van de images op je website. Denk onder andere aan resizing en converting van de afbeeldingen. 
--	Minification: Parcel zal je hele code, JavaScript, CSS en HTML maximaal optimaliseren om zo je website sneller te laten laden. 
--	Parcel supports lazy loading by splitting the bundle into small pieces 
--	Claims to be 10x-20x faster than other JavaScript-based tools 
-
-
-
-
-
-
-
-
+- Image optimisation: parcel supports and helps you optimise the images on your website.  This includes resizing and converting  the images.
+- Minification: Parcel will optimize your entire code, JavaScript, CSS and HTML to make your website load faster.
+- Parcel supports lazy loading by splitting the bundle into small pieces
+- Claims to be 10x-20x faster than other JavaScript-based tools
 
 
 __Webpack__
 
-Webpack is een van de populairste bundlers die nu op de markt staat. Naast het bundelen van al je documenten heeft het meerdere functies die je kan gebruiken om het gebruik van Webpack zo efficiënt mogelijk te maken. Het staat er bekend om dat het makkelijk te gebruiken is en het makkelijk is om het te begrijpen. 
+Webpack is one of the most popular bundlers on the market right now.  In addition to bundling all your documents, it has several functions that can be used to make using Webpack as efficient as possible.  It is known for being easy to use and understand.
 
-De tools die Webpack aanbiedt zijn: 
+The tools that Webpack offers are:
 
--	Optie om plugins te gebruiken om meer features aan je bundler te koppelen
--	Met gebruik van long-term caching mechanisme wordt het bouwen en laden van je applicatie een gemakklijk en snel proces. 
--	Er worden loaders gebruikt om documenten bij elkaar te voegen
--	Maakt gebruik van Hot module replacement waardoor je documenten kan aanpassen zonder dat je je hele applicatie hoeft te herladen. 
-
-
-
+ - Option to use plugins to connect more features to your bundler
+ - Using long-term caching mechanism, building and loading your application becomes an easy and fast process.
+ - Loaders are used to merge documents
+ - Uses Hot module replacement that allows you to modify documents without having to reload your entire application.
+ 
 __Browserify__
 
-Browserify is ook een populaire bundler die bekend staat als de grootste concurrent van Webpack. Het is makkelijk te gebruiken en biedt, net als de andere bundlers, andere functies aan naast het bundlen van  code. 
+Browserify is also a popular bundler known as Webpack's biggest competitor.  It is easy to use and, like the other bundlers, offers other functions besides bundling code.
+
+The tools Browserify offers are:
+
+ - Easy to use if you have experience in Node.js
+ - Supports CSS and SCSS files
+ - Needs plugins ( also called transforms ) to merge everything together and make it browser readable
  
-De tools die Browserify aanbiedt zijn:
--	Makkelijk te gebruiken als je ervaring hebt in Node.js
--	Supports CSS and SCSS files
--	Heeft plugins ( worden ook wel transforms genoemd ) nodig om alles samen te voegen en leesbaar te maken voor de browser 
 
 __ESbuild__
 
-Esbuild heeft als doel om de snelste bundler te zijn die op dit moment op de markt zijn. Het is vergeleken met de andere bundlers best nieuw waardoor er niet veel mensen van af weten. Daarnaast zijn ze nu nog vooral bezig met het verbeteren en opbouwen van de bundler. 
+Esbuild aims to be the fastest bundler on the market today.  It is quite new compared to the other bundlers, so not many people know about it.  In addition, they are currently mainly working on improving and building the bundler.
 
-De tools die ESbuild op dit moment aanbiedt zijn:
--	Maakt gebruik van een API voor JavaScript
--	Een aanbod voor verschillende plugins die gedownload kunnen worden
--	Is snel en effectief zonder het gebruik van een cache
+The tools that ESbuild currently offers are:
 
+- Uses an API for JavaScript
+- An offer for different plugins that can be downloaded
+- Is fast and effective without using a cache
 
+__My choice__
 
-__Mijn keuze__
+After this research, a considerable amount of knowledge was gained regarding the different blundlers currently on the market.  ESbuild is what I'm pretty new to researching so it doesn't currently have many features that could be relevant to our project.  Browserify could be a good option but needs plugins to make it work.  This again takes time to install and examine everything.  Webpack could also be a very good option.  It is easy to use and gives the opportunity to grow further through the use of plugins.  But I personally choose Parcel because the features fit our project well.  It will optimize and load all the images we have on our website without affecting the speed of the website.  Furthermore, it is known as the fastest bundler on the market.
 
-Na dit onderzoek heb ik veel kunnen leren over de verschillende blundlers die momenteel op de markt staan. Ik heb nu een duidelijk overzicht en kan nu goed gaan kijken naar welke bundler geschrikt zou kunnen zijn voor ons project. ESbuild is wat ik in het onderzoek best nieuw waardoor het momenteel niet veel functies heeft die relevant zou kunnen zijn voor ons project. Browserify zou een goede optie kunnen zijn maar heeft plugins nodig om het te laten werken. Dit neemt weer tijd in om alles te installeren en te onderzoeken. Webpack zou ook een hele goede optie kunnen zijn. Het is makkelijk te gebruiken en geeft de mogelijkheid om verder te groeien door het gebruik van plugins. Maar ik kies persoonlijk voor Parcel omdat de features goed passen bij ons project. Het zal alle images die wij op onze website hebben zo optimalizeren en in laden zonder dat het de snelheid van de website beinvloed. Verder staat het bekend als de snelste bundler die op de markt staat. 
-
-
-__Bronnen:__
+__Resources:__
 
 -	https://parceljs.org
 -	https://dev.to/underscorecode/javascript-bundlers-an-in-depth-comparative-is-webpack-still-the-best-bundler-in-2021-59jk
 -	https://enlear.academy/top-5-javascript-module-bundlers-for-2021-e6fe17657fb
 -	https://esbuild.github.io
-
-Dit stuk is geschreven door Anneke 
