@@ -58,9 +58,15 @@ __My choice__
 
 After this research, a considerable amount of knowledge was gained regarding the different blundlers currently on the market.  ESbuild is what I'm pretty new to researching so it doesn't currently have many features that could be relevant to our project.  Browserify could be a good option but needs plugins to make it work.  This again takes time to install and examine everything.  Webpack could also be a very good option.  It is easy to use and gives the opportunity to grow further through the use of plugins.  But I personally choose Parcel because the features fit our project well.  It will optimize and load all the images we have on our website without affecting the speed of the website.  Furthermore, it is known as the fastest bundler on the market.
 
-__Resources:__
+## Sources:
 
 -	https://parceljs.org
 -	https://dev.to/underscorecode/javascript-bundlers-an-in-depth-comparative-is-webpack-still-the-best-bundler-in-2021-59jk
 -	https://enlear.academy/top-5-javascript-module-bundlers-for-2021-e6fe17657fb
 -	https://esbuild.github.io
+
+
+## Author 
+
+Anneke Steller
+
