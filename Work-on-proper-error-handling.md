@@ -1,6 +1,8 @@
 # Error Handling
+
 ## What is error handling and why should you use it?
 Bug fixing is quite difficult and sometimes it can take a long time to find and fix the error, but error handling can help you with that. Error handling helps you to find the errors and helps you to solve the found errors as soon as possible. This is not something you should necessarily use, but it saves you a lot of time and frustration if you do use error handling in your code.
+
 
 ## Types of errors
 All errors can be divided into two categories: operational errors and programmer errors. With an operational error, errors are expected in the Node.js runtime. This does not mean that the application itself contains bugs. Think of an operational error such as an invalid user input or an error when connecting to the server. 
@@ -18,9 +20,6 @@ throw new Error ('Something went wrong')
 ```
 With an error object, two things happen; an error object is created and then called (throw). Creating this object is done with ```new Error ('Something went wrong')```. ```new``` is the keyword for a new error object, ```Error``` is the name you give the error object (you can think of a suitable name for this yourself) and ```('Something went wrong')``` is the message that appears in the console log when the error occurs.
 Now that the error object has been created, we can send it by using ```throw```. The throw keyword causes the program to stop and the errormessage to be sent to the console log.
-
-
-
 
 ### Try/catch statement
 ```
@@ -47,12 +46,14 @@ async function someFunction(){
 ```
 
 
-## Toepassing van error handling in Dinder
+## Error handling in the Dinder application
 
 
 
-Door Pip 
+By Pip 
 
+
+## Sources
 https://sematext.com/blog/node-js-error-handling/
 
 https://www.geeksforgeeks.org/how-to-handle-errors-in-node-js/#:~:text=Error%20handling%20is%20a%20mandatory%20step%20in%20application,because%20their%20behavior%20may%20vary%2C%20unlike%20synchronous%20functions.
