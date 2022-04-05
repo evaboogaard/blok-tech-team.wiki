@@ -21,13 +21,6 @@ throw new Error ('Something went wrong')
 With an error object, two things happen; an error object is created and then called (throw). Creating this object is done with ```new Error ('Something went wrong')```. ```new``` is the keyword for a new error object, ```Error``` is the name you give the error object (you can think of a suitable name for this yourself) and ```('Something went wrong')``` is the message that appears in the console log when the error occurs.
 Now that the error object has been created, we can send it by using ```throw```. The throw keyword causes the program to stop and the errormessage to be sent to the console log.
 
-### Try/catch statement
-```
-try {
-  // some code
-} catch (e) {}
-```
-
 ### Promises
 A promise is a JavaScript object with a value that will be used in the future, which allows us to make asynchronous code work as synchronous code. Promises work like a chain reaction, where one action is executed, then the next, etc. This is very useful, because then you can immediately see where the error occurs. In synchronous code you can use try/catch, but in asynchronous code you can better use promises. Here is an example of a promise: 
 ```
