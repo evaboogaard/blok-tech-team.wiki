@@ -21,14 +21,6 @@ throw new Error ('Something went wrong')
 With an error object, two things happen; an error object is created and then called (throw). Creating this object is done with ```new Error ('Something went wrong')```. ```new``` is the keyword for a new error object, ```Error``` is the name you give the error object (you can think of a suitable name for this yourself) and ```('Something went wrong')``` is the message that appears in the console log when the error occurs.
 Now that the error object has been created, we can send it by using ```throw```. The throw keyword causes the program to stop and the errormessage to be sent to the console log.
 
-### Async/await
-```
-async function someFunction(){
-  try{
-    await someOtherFunction()
-  } catch (err) {
-  
-```
 
 ### Callbacks
 When you call a function in another function, it's called a callback. So callbacks actually form connections between different functions. For example, callbacks look like this:
@@ -57,16 +49,31 @@ function doSomething2(){
     // ...
 }
 
-function doSomething3(){
-    // ...
-}
-
 doSomething1()
   .then(doSomething2)
-  .then(doSomething3)
   .catch(err => console.error(err))
+  .finally {
+    console.log("code will always run, regardless of whether it was succesfull or not")
+  }
 ```
 
+
+### Async/await
+Nowadays async/await in combination with try/catch is used more often instead of promises. This is because it looks clearer and nowadays it is recommended to handle error handling this way. Below you'll see the same code as written above at promises, but as you may have noticed, the code written with async/await and try/catch is much shorter and easier to read.
+
+```
+async function doSomething1(){
+  try{
+    await doSomething2()
+  } catch (error) {
+    console.log("An error has occurred", error)
+  } finally {
+    console.log("code will always run, regardless of whether it was succesfull or not")
+  }
+```
+
+## Conclusion
+There are many ways to work on proper error handling, I have explained the three most important ones; callbacks, promises and async/await functions. All three are fine to use but if you are going to work on a large project, you want to write your code as short and as clear as possible. For that you can best use async/await functions in combination with try/catch/finally.
 
 
 
@@ -85,3 +92,7 @@ https://www.geeksforgeeks.org/how-to-handle-errors-in-node-js/#:~:text=Error%20h
 https://stackify.com/node-js-error-handling/
 
 https://nodejs.dev/learn/error-handling-in-nodejs
+
+https://www.youtube.com/watch?v=pt_cwna0r0s
+
+https://www.youtube.com/watch?v=ZYb_ZU8LNxs
