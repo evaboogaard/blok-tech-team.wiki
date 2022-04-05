@@ -29,7 +29,20 @@ try {
 ```
 
 ### Promises
+A promise is a JavaScript object with a value that will be used in the future, which allows us to make asynchronous code work as synchronous code. Promises work like a chain reaction, where one action is executed, then the next, etc. This is very useful, because then you can immediately see where the error occurs. In synchronous code you can use try/catch, but in asynchronous code you can better use promises. Here is an example of a promise: 
 ```
+function doSomething1() {
+    return Promise.resolve('Do some stuff');
+}
+
+function doSomething2(){
+    // ...
+}
+
+function doSomething3(){
+    // ...
+}
+
 doSomething1()
   .then(doSomething2)
   .then(doSomething3)
