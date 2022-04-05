@@ -78,10 +78,10 @@ There are many ways to work on proper error handling, I have explained the three
 
 
 ## Error handling in the Dinder application
+In Dinder, we used async/await functions along with try/catch/finally, for the reasons mentioned earlier. This is how we applied error handling in practice:
 
 
 
-By Pip 
 
 
 ## Sources
@@ -96,3 +96,6 @@ https://nodejs.dev/learn/error-handling-in-nodejs
 https://www.youtube.com/watch?v=pt_cwna0r0s
 
 https://www.youtube.com/watch?v=ZYb_ZU8LNxs
+
+
+Written by Pip 
