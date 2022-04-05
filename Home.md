@@ -14,4 +14,6 @@ Through out this wiki you can read about the documentation of this project, how 
 
 For this project we all had to research a different topic and integrate this in our application. 
 
+Here is a [spreadsheet](https://docs.google.com/spreadsheets/d/1l7iUVj3fSX90IgpanXMuKQOhjb8mTWp64-s7117nwr0/edit#gid=0) where we share our most valuable commits, this way you won't have to dive into the labyrinth that is this GitHub Repo.
+
 
