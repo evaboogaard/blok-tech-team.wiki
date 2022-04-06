@@ -30,7 +30,7 @@
 
 ## Topics 
 
-* [Compression]https://github.com/evaboogaard/blok-tech-team/wiki/Compression)
+* [Compression](https://github.com/evaboogaard/blok-tech-team/wiki/Compression)
 * [Nodemailer](https://github.com/evaboogaard/blok-tech-team/wiki/Nodemailer)
 * [Work on proper error handling ](https://github.com/evaboogaard/blok-tech-team/wiki/Work-on-proper-error-handling)
 * [Use Mongoose to object model your database](https://github.com/evaboogaard/blok-tech-team/wiki/Use-Mongoose-to-object-model-your-database)
