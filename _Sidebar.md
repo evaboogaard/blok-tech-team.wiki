@@ -25,7 +25,7 @@
 
 * [Register and login](https://github.com/evaboogaard/blok-tech-team/wiki/Register-and-login)
 * [Swiping + each user gets his own results](https://github.com/evaboogaard/blok-tech-team/wiki/Swiping)
-* [Filter](https://github.com/evaboogaard/blok-tech-team/wiki/Filters)
+* [Filter](https://github.com/evaboogaard/blok-tech-team/wiki/Filter)
 
 
 ## Topics 
