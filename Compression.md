@@ -1,0 +1,22 @@
+Adding compression to our Express application will encode information into a smaller size than it originally was.
+
+Cons:
+
+* Decreases the bandwith usage of an application
+* And providing faster download speed for clients
+
+How to install:
+
+1. npm install compression (in the terminal)
+
+2. require the package in index.js --->   const compression = require('compression');
+
+3. app.use(compression());
+
+4. Determine from which threshold and level you want your files to be compressed.
+app.use(compression({
+level: 6, // You can choose from level 0-9. 6 is best for processor usage optimalisation
+threshold 0 // Makes every file from 0KB compress.
+));
+
+
