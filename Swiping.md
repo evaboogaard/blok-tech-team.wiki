@@ -11,11 +11,16 @@ Now the fun begins, I placed a filter on ```allRestaurants``` that looks for all
 
 ![image](https://user-images.githubusercontent.com/54938035/162040083-76813ebf-4f91-4509-b910-750340215a9d.png)
 
-**User collection in database:**
+![image](https://user-images.githubusercontent.com/54938035/162043893-0a832e63-041d-42cf-b594-307663511b77.png)
 
 
-![image](https://user-images.githubusercontent.com/54938035/162039532-8a94308c-9b62-47d3-b271-bea43eb0f787.png)
+## User (dis)likes
+When creating a new account, two empty arrays are sent to the database; liked and disliked. This is done by the userschema:
 
+![image](https://user-images.githubusercontent.com/54938035/162044050-da8ae7a9-1672-4d1e-b088-2e1a4d383b81.png)
 
-When creating a new account, two empty arrays are sent to the database; liked and disliked.
+Then when the user creates an account this is what is stored in the database:
+
+![image](https://user-images.githubusercontent.com/54938035/162042639-cf99f0d5-172a-47cb-9419-8ba579b38118.png)
+
 
