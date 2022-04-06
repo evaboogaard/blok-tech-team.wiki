@@ -7,45 +7,194 @@ When rendering the home page, a search is made for the user with the same email 
 
 Now the fun begins, I placed a filter on ```allRestaurants``` that looks for all restaurants whose restaurant id is not found in both the array liked and disliked of the current user. So this will be an array containing all restaurants that the user has not yet given an opinion on. I then store the first restaurant from this array in ```data```, and this data is then sent along with the rendering of the home page.
 
+```
+app.get("/home", ensureAuthenticated, async (req, res) => {
+  try {
+    const currentUser = await user.findOne({ email: req.user.email });
+    const allRestaurants = await restaurant.find().lean().exec();
+
+    const filteredRestaurants = allRestaurants.filter((restaurant) => {
+      return (
+        !currentUser.liked.includes(restaurant.id) &&
+        !currentUser.disliked.includes(restaurant.id)
+      );
+    });
+
+    const data = filteredRestaurants[0];
+    res.render("home", { data: data });
+  } catch (err) {
+    console.error("Error loading homepage: " + err.message);
+  }
+});
+```
+
+
 **Restaurant collection in database:**
 
 ![image](https://user-images.githubusercontent.com/54938035/162040083-76813ebf-4f91-4509-b910-750340215a9d.png)
-
-![image](https://user-images.githubusercontent.com/54938035/162043893-0a832e63-041d-42cf-b594-307663511b77.png)
 
 
 ## User (dis)likes
 When creating a new account, two empty arrays are sent to the database; ```liked``` and ```disliked```. This is done by the userschema:
 
-![image](https://user-images.githubusercontent.com/54938035/162044050-da8ae7a9-1672-4d1e-b088-2e1a4d383b81.png)
+```
+// Mongoose
+const mongoose = require("mongoose");
 
+// userschema
+const userSchema = new mongoose.Schema({
+  fname: {
+    type: String,
+    required: true,
+    trim: true,
+    minLength: [2, "Name is too short!"],
+    maxLength: [100, "Name is too long!"],
+  },
+  lname: {
+    type: String,
+    required: true,
+    trim: true,
+    minLength: [2, "Name is too short!"],
+    maxLength: [200, "Name is too long!"],
+  },
+  email: {
+    type: String,
+    required: true,
+    trim: true,
+    minLength: [2, "Email is too short!"]
+  },
+  password: {
+    type: String,
+    required: true,
+  },
+  liked: {
+    type: Array,
+    required: true,
+  },
+  disliked: {
+    type: Array,
+    required: true,
+  },
+  accountCreated: {
+    type: Date,
+    default: Date.now,
+  },
+});
+
+module.exports = mongoose.model("User", userSchema);
+```
 Then when the user creates an account this is what is stored in the database:
 
 ![image](https://user-images.githubusercontent.com/54938035/162042639-cf99f0d5-172a-47cb-9419-8ba579b38118.png)
 
 If the user gives a restaurant a like, it searches for the current user based on their email address. Then the restaurant id of the restaurant the user swiped on, is added to the current user's ```liked``` array.
-![image](https://user-images.githubusercontent.com/54938035/162053241-6cdbe1dd-a594-4817-a57a-d8c9fa0f78ec.png)
 
+```
+app.post("/like", ensureAuthenticated, async (req, res) => {
+  try {
+    await user.updateOne(
+      { email: req.user.email },
+      { $push: { liked: req.body.id } }
+    );
 
-![image](https://user-images.githubusercontent.com/54938035/162047634-6449af61-8acf-41da-88cd-89c88bf88674.png)
+    const currentUser = await user.findOne({ email: req.user.email });
+    const allRestaurants = await restaurant.find().lean().exec();
+
+    const filteredRestaurants = allRestaurants.filter((restaurant) => {
+      return (
+        !currentUser.liked.includes(restaurant.id) &&
+        !currentUser.disliked.includes(restaurant.id)
+      );
+    });
+
+    const data = await filteredRestaurants[0];
+    res.render("home", { data: data });
+  } catch (err) {
+    console.error("Error on like: " + err.message);
+  }
+});
+```
 
 
 When disliking, the same thing happens as when liking, only now the array disliked is updated.
 
-![image](https://user-images.githubusercontent.com/54938035/162047676-3b82f39d-f3bb-4041-b2ea-7f8a50e9e3c1.png)
+```
+app.post("/dislike", ensureAuthenticated, async (req, res) => {
+  try {
+    await user.updateOne(
+      { email: req.user.email },
+      { $push: { disliked: req.body.id } }
+    );
+
+    const currentUser = await user.findOne({ email: req.user.email });
+    const allRestaurants = await restaurant.find().lean().exec();
+
+    const filteredRestaurants = allRestaurants.filter((restaurant) => {
+      return (
+        !currentUser.liked.includes(restaurant.id) &&
+        !currentUser.disliked.includes(restaurant.id)
+      );
+    });
+
+    const data = await filteredRestaurants[0];
+    res.render("home", { data: data });
+  } catch (err) {
+    console.error("Error on dislike: " + err.message);
+  }
+});
+```
 
 ## Render likes page with all liked restaurants
 To show all the restaurants that the user has liked, almost the same code is executed as when rendering the homepage. Instead of filtering for all restaurants that are not in the liked array and not in the disliked array, we instead look for all restaurants that are in the liked array. Then we render the liked page and pass in an array with all the restaurants found.
 
-![image](https://user-images.githubusercontent.com/54938035/162048151-8e121721-3e98-43aa-ba61-bd13c7c339b9.png)
+```
+app.get("/likes", ensureAuthenticated, async (req, res) => {
+  try {
+    const currentUser = await user.findOne({ email: req.user.email });
+    const allRestaurants = await restaurant.find().lean().exec();
 
-![image](https://user-images.githubusercontent.com/54938035/162053620-aaaa032d-44e7-449f-86fc-3157297bd5f0.png)
+    const likedRestaurants = allRestaurants.filter((restaurant) => {
+      return currentUser.liked.includes(restaurant.id);
+    });
+    res.render("likes", { data: likedRestaurants });
+  } catch (err) {
+    console.error("Error loading likes: " + err.message);
+  }
+});
+```
 
 
 ## Remove restaurants from likes
 If the user changes his mind and would have preferred to dislike a restaurant that he has given a like, he can remove it from the likes list. First the restaurant id is removed from the liked array and then pushed into the disliked array. This ensures that the restaurant does not return to the stack.
 
-![image](https://user-images.githubusercontent.com/54938035/162051837-bdc19108-4fca-4405-9fbd-f02f0b9d9302.png)
+```
+app.post("/remove", ensureAuthenticated, async (req, res) => {
+  try {
+    // Remove restaurantid from liked
+    await user.updateOne(
+      { email: req.user.email },
+      { $pull: { liked: req.body.id } }
+    );
+
+    // Add restaurantid to disliked
+    await user.updateOne(
+      { email: req.user.email },
+      { $push: { disliked: req.body.id } }
+    );
+
+    const currentUser = await user.findOne({ email: req.user.email });
+    const allRestaurants = await restaurant.find().lean().exec();
+
+    const likedRestaurants = allRestaurants.filter((restaurant) => {
+      return currentUser.liked.includes(restaurant.id);
+    });
+
+    res.render("likes", { data: likedRestaurants });
+  } catch (err) {
+    console.error("Error remove restaurant: " + err.message);
+  }
+});
+```
 
 
 
