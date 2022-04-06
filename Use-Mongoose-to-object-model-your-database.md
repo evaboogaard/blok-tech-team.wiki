@@ -1,4 +1,4 @@
-# Mongoose
+## Mongoose
 
 During my individual project I did not use Mongoose. So for me it is new to work with schemas and validation. First I'm going to look at what exactly Mongoose is:
 
