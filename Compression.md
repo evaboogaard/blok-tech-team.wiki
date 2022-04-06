@@ -31,3 +31,8 @@ You can check if it worked:
 2. Check network
 3. Check headers here you can see encoding: gzip.
 
+# Sources
+https://www.youtube.com/watch?v=jZ6x5Ab7Bgc
+https://www.npmjs.com/package/compression
+
+# Made by Daniël Vink
