@@ -31,3 +31,11 @@ If the user gives a restaurant a like, it searches for the current user based on
 When disliking, the same thing happens as when liking, only now the array disliked is updated.
 
 ![image](https://user-images.githubusercontent.com/54938035/162047676-3b82f39d-f3bb-4041-b2ea-7f8a50e9e3c1.png)
+
+## Render likes page with all liked restaurants
+To show all the restaurants that the user has liked, almost the same code is executed as when rendering the homepage. Instead of filtering for all restaurants that are not in the liked array and not in the disliked array, we instead look for all restaurants that are in the liked array. Then we render the liked page and pass in an array with all the restaurants found.
+
+![image](https://user-images.githubusercontent.com/54938035/162048151-8e121721-3e98-43aa-ba61-bd13c7c339b9.png)
+
+
+
