@@ -24,6 +24,8 @@ Then when the user creates an account this is what is stored in the database:
 ![image](https://user-images.githubusercontent.com/54938035/162042639-cf99f0d5-172a-47cb-9419-8ba579b38118.png)
 
 If the user gives a restaurant a like, it searches for the current user based on their email address. Then the restaurant id of the restaurant the user swiped on, is added to the current user's ```liked``` array.
+![image](https://user-images.githubusercontent.com/54938035/162053241-6cdbe1dd-a594-4817-a57a-d8c9fa0f78ec.png)
+
 
 ![image](https://user-images.githubusercontent.com/54938035/162047634-6449af61-8acf-41da-88cd-89c88bf88674.png)
 
@@ -36,6 +38,16 @@ When disliking, the same thing happens as when liking, only now the array dislik
 To show all the restaurants that the user has liked, almost the same code is executed as when rendering the homepage. Instead of filtering for all restaurants that are not in the liked array and not in the disliked array, we instead look for all restaurants that are in the liked array. Then we render the liked page and pass in an array with all the restaurants found.
 
 ![image](https://user-images.githubusercontent.com/54938035/162048151-8e121721-3e98-43aa-ba61-bd13c7c339b9.png)
+
+![image](https://user-images.githubusercontent.com/54938035/162053620-aaaa032d-44e7-449f-86fc-3157297bd5f0.png)
+
+
+## Remove restaurants from likes
+If the user changes his mind and would have preferred to dislike a restaurant that he has given a like, he can remove it from the likes list. First the restaurant id is removed from the liked array and then pushed into the disliked array. This ensures that the restaurant does not return to the stack.
+
+![image](https://user-images.githubusercontent.com/54938035/162051837-bdc19108-4fca-4405-9fbd-f02f0b9d9302.png)
+
+
 
 
 
