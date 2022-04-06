@@ -24,9 +24,9 @@
 ## Features 
 
 * [Register and login](https://github.com/evaboogaard/blok-tech-team/wiki/Register-and-login)
-* [Swiping ](https://github.com/evaboogaard/blok-tech-team/wiki/Swiping)
+* [Swiping + each user gets his own results](https://github.com/evaboogaard/blok-tech-team/wiki/Swiping)
 * [Filter](https://github.com/evaboogaard/blok-tech-team/wiki/Filters)
-* [Each user gets his own results](https://github.com/evaboogaard/blok-tech-team/wiki/Each-user-gets-his-own-results)
+
 
 ## Topics 
 
