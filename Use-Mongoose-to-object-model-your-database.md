@@ -42,6 +42,7 @@ There are also a number of other validators you can use:
 
 It is also possible to create custom validators, we have done this for example with email. It is not possible to register the same email twice.
 
-
+## Author
+Max van Liempdt
 
 
