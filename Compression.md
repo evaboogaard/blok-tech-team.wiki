@@ -25,3 +25,9 @@ app.use(compression({
 })
 )
 ```
+You can check if it worked:
+
+1. Press F12
+2. Check network
+3. Check headers here you can see encoding: gzip.
+
