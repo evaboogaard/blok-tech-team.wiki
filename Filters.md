@@ -1,4 +1,3 @@
-## Filter
 Max has been working on making the filter. This allows you to filter between your liked restaurants. You can filter by the following properties:
 * Distance
 * Number of stars
