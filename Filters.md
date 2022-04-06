@@ -9,7 +9,7 @@ It is also possible to use a button to restore all filters so you can see all li
 ![FireShot Capture 017 -  - dinderapp herokuapp com](https://user-images.githubusercontent.com/94384526/162057985-f1cc6128-b81c-401a-b31d-8ea35a042a80.png)
 
 
-## How was it made?
+## How is it made?
 
 The app first searches for all restaurants that have been liked by the user. Then the app looks at what input is in the form with req.body. This input is used to find restaurants that meet these requirements. The restaurants are then reloaded on the like page.
 
