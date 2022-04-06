@@ -98,5 +98,5 @@ https://www.youtube.com/watch?v=pt_cwna0r0s
 
 https://www.youtube.com/watch?v=ZYb_ZU8LNxs
 
-
-Written by Pip 
+## Author
+Written by [Pip Harsveld](https://github.com/PipHarsveld)
