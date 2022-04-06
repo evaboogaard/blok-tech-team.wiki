@@ -144,6 +144,9 @@ app.post("/dislike", ensureAuthenticated, async (req, res) => {
 });
 ```
 
+![image](https://user-images.githubusercontent.com/54938035/162059268-d45a89e9-467c-4ecb-a5f7-e7ef55bc11b7.png)
+
+
 ## Render likes page with all liked restaurants
 To show all the restaurants that the user has liked, almost the same code is executed as when rendering the homepage. Instead of filtering for all restaurants that are not in the liked array and not in the disliked array, we instead look for all restaurants that are in the liked array. Then we render the liked page and pass in an array with all the restaurants found.
 
