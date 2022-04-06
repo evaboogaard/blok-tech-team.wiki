@@ -15,7 +15,7 @@ Now the fun begins, I placed a filter on ```allRestaurants``` that looks for all
 
 
 ## User (dis)likes
-When creating a new account, two empty arrays are sent to the database; liked and disliked. This is done by the userschema:
+When creating a new account, two empty arrays are sent to the database; ```liked``` and ```disliked```. This is done by the userschema:
 
 ![image](https://user-images.githubusercontent.com/54938035/162044050-da8ae7a9-1672-4d1e-b088-2e1a4d383b81.png)
 
@@ -23,4 +23,11 @@ Then when the user creates an account this is what is stored in the database:
 
 ![image](https://user-images.githubusercontent.com/54938035/162042639-cf99f0d5-172a-47cb-9419-8ba579b38118.png)
 
+If the user gives a restaurant a like, it searches for the current user based on their email address. Then the restaurant id of the restaurant the user swiped on, is added to the current user's ```liked``` array.
 
+![image](https://user-images.githubusercontent.com/54938035/162047634-6449af61-8acf-41da-88cd-89c88bf88674.png)
+
+
+When disliking, the same thing happens as when liking, only now the array disliked is updated.
+
+![image](https://user-images.githubusercontent.com/54938035/162047676-3b82f39d-f3bb-4041-b2ea-7f8a50e9e3c1.png)
