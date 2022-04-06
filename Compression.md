@@ -14,9 +14,5 @@ How to install:
 3. app.use(compression());
 
 4. Determine from which threshold and level you want your files to be compressed.
-app.use(compression({
-level: 6, // You can choose from level 0-9. 6 is best for processor usage optimalisation
-threshold 0 // Makes every file from 0KB compress.
-));
-
+![compression middleware code](http://prntscr.com/BrfGL9x181za)
 
