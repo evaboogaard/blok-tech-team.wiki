@@ -9,10 +9,14 @@ How to install:
 
 1. npm install compression (in the terminal)
 
-2. require the package in index.js --->   const compression = require('compression');
-
-3. app.use(compression());
-
+2. require the package in index.js    
+```
+const compression = require('compression');
+```
+3. Use the middleware
+```
+app.use(compression());
+```
 4. Determine from which threshold and level you want your files to be compressed.
 ```
 app.use(compression({
