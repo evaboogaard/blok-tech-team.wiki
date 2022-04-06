@@ -14,5 +14,5 @@ How to install:
 3. app.use(compression());
 
 4. Determine from which threshold and level you want your files to be compressed.
-![compression middleware code](http://prntscr.com/BrfGL9x181za)
+<img width="887" alt="middleware compression" src="https://prnt.sc/BrfGL9x181za">
 
