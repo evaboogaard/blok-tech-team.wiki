@@ -78,8 +78,9 @@ There are many ways to work on proper error handling, I have explained the three
 
 
 ## Error handling in the Dinder application
-In Dinder, we used async/await functions along with try/catch/finally, for the reasons mentioned earlier. This is how we applied error handling in practice:
+In Dinder, we used async/await functions along with try/catch, for the reasons mentioned earlier. This is how we applied error handling in practice:
 
+![image](https://user-images.githubusercontent.com/54938035/162036599-3d5b8461-96d6-434f-aac5-744bcb7991be.png)
 
 
 
