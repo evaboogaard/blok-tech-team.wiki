@@ -80,3 +80,73 @@ $err-color: rgb(179, 0, 0);
 
 
 ## Progressive Enhancement
+Progressive Enhancement enhances the client-side experience. It means that even when JavaScript is turned off, the website should still work. The HTML framework has to work well.
+
+This is why we required all of the input fields in the HTML, so JavaScript isn't necessary for the form to work.
+
+
+```html
+      <form action="/createaccount" id="register" method="POST">
+        <fieldset>
+          <label for="fname">First name</label>
+          <input type="fname" id="fname" name="fname" placeholder="Enter Name" value="" required>
+        </fieldset>
+
+        <fieldset>
+          <label for="lname">Last name</label>
+          <input type="lname" id="lname" name="lname" placeholder="Enter Name" value="" required>
+        </fieldset>
+
+        <fieldset>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter Email" value="" required>   
+        </fieldset>
+
+        <fieldset>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Create Password" value="" required>
+        </fieldset>
+
+        <fieldset>
+          <label for="password2">Confirm Password</label>
+          <input type="password" id="password2" name="password2" placeholder="Confirm Password" value="" required>
+        </fieldset>
+
+        <div id="error"></div>
+        
+        <button type="submit" form="register">
+          Create Account
+        </button>
+        
+      </form>
+```
+
+That's nice and all, but we actually want some Progressive Enhancement, which means we're going to use JavaScript. Firstly, we're going to 'unrequire' all of the input fields. We want to create custom error messages on our own conditions and that doesn't work when HTML is requiring input, because HTML requirements override our JavaScript code.
+
+```javascript
+const unrequire = () => {
+	document.getElementById("fname").removeAttribute("required");
+	document.getElementById("lname").removeAttribute("required");
+	document.getElementById("email").removeAttribute("required");
+	document.getElementById("password").removeAttribute("required");
+	document.getElementById("password2").removeAttribute("required");
+}
+
+unrequire();
+```
+Now that we fixed this, we can create our own conditions! Yay! There are many different ways to use Progressive Enhancement in a form, here are the ways we implemented it.
+
+### Empty Input
+When the user tries to submit the form while there are still some empty fields left, JavaScript will send a message that says 'empty input'. The input fields all get a class assigned to them, which created a red outline and box shadow. There's also a little shake animation that lets the user know where the error is.
+
+
+<img width="310" alt="Schermafbeelding 2022-04-07 om 12 40 25" src="https://user-images.githubusercontent.com/94062754/162181246-b0f39f02-057a-46ef-9db4-15f373d74faa.png">
+
+
+
+### Unmatching passwords
+Submitting a form where the passwords don't match shouldn't be possible, which is why JavaScript sends a message to the user that says 'Match passwords'.
+<img width="306" alt="Schermafbeelding 2022-04-07 om 12 40 58" src="https://user-images.githubusercontent.com/94062754/162181346-5b7fc8b1-8937-44f5-9996-8d9ef8f5dbf1.png">
+
+
+
