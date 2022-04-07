@@ -42,7 +42,7 @@ When the user creates their account, this is what's saved in the database. We us
 By finding the user by their e-mail address, we can manipulate this user data - which means we can delete or update a user. Using sessions we can log a user in or out.
 
 We used passport to write a user into a session and log them in.`
-```
+```javascript
 const LocalStrategy = require("passport-local").Strategy;
 
 const bcrypt = require("bcrypt");
@@ -90,7 +90,7 @@ We did this by using the passport-local package manager.
 
 For a user to get into a session they have to be authenticated. When a use logs in they get authenticated. This works together with the auth file
 
-```
+```javascript
 module.exports = {
     ensureAuthenticated: function(req, res, next) {
       if (req.isAuthenticated()) {
