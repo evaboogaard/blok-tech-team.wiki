@@ -198,8 +198,3 @@ app.post("/remove", ensureAuthenticated, async (req, res) => {
   }
 });
 ```
-
-
-
-
-
