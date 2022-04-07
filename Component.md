@@ -142,7 +142,9 @@ Now that we fixed this, we can create our own conditions! Yay! There are many di
 When the user tries to submit the form while there are still some empty fields left, JavaScript will send a message that says 'empty input'. The input fields all get a class assigned to them, which created a red outline and box shadow. There's also a little shake animation that lets the user know where the error is.
 
 ***
+
 <img width="310" alt="Schermafbeelding 2022-04-07 om 12 40 25" src="https://user-images.githubusercontent.com/94062754/162181246-b0f39f02-057a-46ef-9db4-15f373d74faa.png">
+
 ***
 
 
@@ -151,9 +153,15 @@ When the user tries to submit the form while there are still some empty fields l
 Submitting a form where the passwords don't match shouldn't be possible, which is why JavaScript sends a message to the user that says 'Match passwords'.
 
 ***
+
 <img width="306" alt="Schermafbeelding 2022-04-07 om 12 40 58" src="https://user-images.githubusercontent.com/94062754/162181346-5b7fc8b1-8937-44f5-9996-8d9ef8f5dbf1.png">
+
 ***
 
 We also added progressive enhancement to the starting animation: when JS is supported, you click the start button and the other buttons will appear. We made the animation work when JS is turned off, you just can't click the start button.
+
+## So, what did we learn today?
+Progressive Enhancement comes in many shapes and sizes, but the most important thing for this project is: your feature has to work for a system that only supports HTML. You then enhance the feature by using CSS. You THEN enhance the feature even further with JavaScript. This way, everyone can enjoy your application and everyone is happy and no tears will ever flood again.
+
 
 
