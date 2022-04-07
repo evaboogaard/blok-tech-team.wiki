@@ -80,6 +80,8 @@ $err-color: rgb(179, 0, 0);
 
 
 ## Progressive Enhancement
+![image](https://user-images.githubusercontent.com/94062754/162181701-33eb8437-bb77-4577-b455-2b5e7f39dde9.png)
+
 Progressive Enhancement enhances the client-side experience. It means that even when JavaScript is turned off, the website should still work. The HTML framework has to work well.
 
 This is why we required all of the input fields in the HTML, so JavaScript isn't necessary for the form to work.
@@ -152,6 +154,6 @@ Submitting a form where the passwords don't match shouldn't be possible, which i
 <img width="306" alt="Schermafbeelding 2022-04-07 om 12 40 58" src="https://user-images.githubusercontent.com/94062754/162181346-5b7fc8b1-8937-44f5-9996-8d9ef8f5dbf1.png">
 ***
 
-
+We also added progressive enhancement to the starting animation: when JS is supported, you click the start button and the other buttons will appear. We made the animation work when JS is turned off, you just can't click the start button.
 
 
