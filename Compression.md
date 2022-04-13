@@ -49,7 +49,7 @@ Require it in your app.js
 const zlib = require('zlib');
 ```
 
-With this npm package there are 3 cons
+With this npm package there are 3 pro's:
 
 * Memory usage tuning
 * You can compress HTTP requests and responses
