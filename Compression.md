@@ -1,6 +1,6 @@
 Adding compression to our Express application will encode information into a smaller size than it originally was.
 
-Cons:
+Pros:
 
 * Decreases the bandwith usage of an application
 * And providing faster download speed for clients
@@ -31,7 +31,34 @@ You can check if it worked:
 2. Check network
 3. Check headers here you can see encoding: gzip.
 
+## Options for compression
+### ZLib
+There is also a different compression method usable in NodeJS. This Compressions methodes is called zlib. This compression method is more difficult to operate. It uses Gzip, Deflate/inflate and Brotli to compress.
+
+To access it you have to
+
+```
+npm install zlib
+```
+
+The compression and decompression are built around the Node.js Streams API
+
+Require it in your app.js
+
+```
+const zlib = require('zlib');
+```
+
+With this npm package there are 3 cons
+
+* Memory usage tuning
+* You can compress HTTP requests and responses
+* Threadpool usage and performance considerations
+
+With this you can tune your application in a way that it will run faster.
+
 # Sources
+https://nodejs.org/api/zlib.html
 https://www.youtube.com/watch?v=jZ6x5Ab7Bgc
 https://www.npmjs.com/package/compression
 
