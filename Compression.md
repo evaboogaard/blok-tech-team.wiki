@@ -55,7 +55,9 @@ With this npm package there are 3 cons
 * You can compress HTTP requests and responses
 * Threadpool usage and performance considerations
 
-With this you can tune your application in a way that it will run faster.
+# Conclusion
+
+If you use a Compression method for your application you can increase the performance of your application. This will increase the usability for users and also decrease the payload size in data which is served to the users, do this.
 
 # Sources
 https://nodejs.org/api/zlib.html
